@@ -1,0 +1,1238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Traffic Online Services - Superior Court of California, County of Los
+      Angeles
+    </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Open Sans", sans-serif;
+        background-color: #ffffff;
+        -webkit-font-smoothing: antialiased;
+      }
+      .court-blue {
+        background-color: #003366;
+      }
+      .court-blue-text {
+        color: #003366;
+      }
+      .court-gold {
+        color: #c5a059;
+      }
+      .btn-continue {
+        background-color: #003366;
+        color: white;
+      }
+      .btn-continue:hover {
+        background-color: #002244;
+      }
+      .hidden {
+        display: none;
+      }
+      .progress-step {
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+      }
+      .step-icon {
+        width: 24px;
+        height: 24px;
+        margin-right: 8px;
+      }
+      .step-text {
+        font-size: 14px;
+        color: #666;
+      }
+      .step-text.active {
+        color: #003366;
+        font-weight: 600;
+      }
+      .footer-section h6 {
+        color: #003366;
+        font-weight: 700;
+        font-size: 12px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+      }
+      .footer-section a {
+        color: #666;
+        font-size: 13px;
+        text-decoration: none;
+        display: block;
+        margin-bottom: 6px;
+      }
+      .footer-section a:hover {
+        text-decoration: underline;
+      }
+      .nav-link {
+        color: white;
+        text-decoration: none;
+        padding: 8px 16px;
+        font-size: 14px;
+      }
+      .nav-link:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+      .agreement-box {
+        border: 1px solid #ccc;
+        padding: 20px;
+        max-height: 300px;
+        overflow-y: auto;
+        background: #fafafa;
+        margin-bottom: 20px;
+        font-size: 13px;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <!-- Top Header Bar -->
+    <div class="bg-gray-100 border-b border-gray-200 py-2">
+      <div class="max-w-6xl mx-auto px-4 flex justify-end space-x-4 text-xs">
+        <a href="#" class="text-gray-600 hover:underline">Careers</a>
+        <a href="#" class="text-gray-600 hover:underline">Contact the Court</a>
+      </div>
+    </div>
+
+    <!-- Main Header with Logo -->
+    <header class="bg-white py-4 border-b border-gray-200">
+      <div class="max-w-6xl mx-auto px-4 flex items-center justify-between">
+        <a href="#">
+          <img
+            src="https://i.ibb.co/N2QdBWRn/Img-Hunt-Ca-20260201-LIBWEBRESOURCE-8-Lacourt-Header-Logo.png"
+            alt="LA Superior Court Logo"
+            class="h-16 w-auto"
+          />
+        </a>
+        <div class="flex items-center space-x-4">
+          <button class="text-gray-600 hover:text-gray-800">
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+              ></path>
+            </svg>
+          </button>
+          <button class="md:hidden text-gray-600">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="court-blue">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex items-center">
+          <a href="#" class="nav-link">Home</a>
+          <a href="#" class="nav-link">Traffic Online Services</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Title Section -->
+    <div class="bg-gray-50 border-b border-gray-200 py-6">
+      <div class="max-w-6xl mx-auto px-4">
+        <h1 class="text-3xl font-bold court-blue-text">
+          Traffic Online Services
+        </h1>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+      <div class="max-w-6xl mx-auto px-4 py-8">
+        <div class="flex flex-col lg:flex-row gap-8">
+          <!-- Left Sidebar - Progress Steps -->
+          <div class="lg:w-64 flex-shrink-0">
+            <div class="bg-white border border-gray-200 rounded p-4">
+              <p class="text-sm text-gray-600 mb-4">
+                <strong>Progress:</strong>
+              </p>
+
+              <!-- Step 1 - Active -->
+              <div class="progress-step">
+                <img
+                  src="https://i.ibb.co/xqvWG4NC/Img-Hunt-Ca-20260201-step-Active.png"
+                  alt="Active"
+                  class="step-icon"
+                />
+                <span class="step-text active">Step 1<br />User Agreement</span>
+              </div>
+
+              <!-- Step 2 - Inactive -->
+              <div class="progress-step">
+                <img
+                  src="https://i.ibb.co/WNqJgvQd/Img-Hunt-Ca-20260201-step-In-Active.png"
+                  alt="Inactive"
+                  class="step-icon"
+                />
+                <span class="step-text">Step 2<br />Retrieve Ticket Info</span>
+              </div>
+
+              <!-- Step 3 - Inactive -->
+              <div class="progress-step">
+                <img
+                  src="https://i.ibb.co/WNqJgvQd/Img-Hunt-Ca-20260201-step-In-Active.png"
+                  alt="Inactive"
+                  class="step-icon"
+                />
+                <span class="step-text">Step 3<br />Online Ticket Options</span>
+              </div>
+
+              <!-- Step 4 - Inactive -->
+              <div class="progress-step">
+                <img
+                  src="https://i.ibb.co/WNqJgvQd/Img-Hunt-Ca-20260201-step-In-Active.png"
+                  alt="Inactive"
+                  class="step-icon"
+                />
+                <span class="step-text">Step 4<br />Payment/Reservation</span>
+              </div>
+
+              <!-- Step 5 - Inactive -->
+              <div class="progress-step">
+                <img
+                  src="https://i.ibb.co/WNqJgvQd/Img-Hunt-Ca-20260201-step-In-Active.png"
+                  alt="Inactive"
+                  class="step-icon"
+                />
+                <span class="step-text">Step 5<br />Confirmation</span>
+              </div>
+            </div>
+
+            <!-- Print Button -->
+            <button
+              class="mt-4 w-full border border-gray-300 bg-white px-4 py-2 text-sm text-gray-700 rounded hover:bg-gray-50 flex items-center justify-center"
+            >
+              <svg
+                class="w-4 h-4 mr-2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"
+                ></path>
+              </svg>
+              Print
+            </button>
+          </div>
+
+          <!-- Main Content Area -->
+          <div class="flex-grow">
+            <!-- User Agreement Section -->
+            <div
+              id="agreement-section"
+              class="bg-white border border-gray-200 rounded overflow-hidden"
+            >
+              <div class="p-6">
+                <h2 class="text-xl font-bold court-blue-text mb-4">
+                  Traffic Online Services User Agreement
+                </h2>
+
+                <p class="text-sm text-gray-600 mb-4">
+                  Seleccione su idioma para las transacciones en línea.
+                </p>
+
+                <p class="text-sm mb-4">
+                  Before proceeding you must agree to the
+                  <a href="#" class="text-blue-600 hover:underline"
+                    >Traffic Online Services User Agreement</a
+                  >.
+                </p>
+
+                <!-- Agreement Text Box -->
+                <div class="agreement-box">
+                  <p class="font-bold mb-3">
+                    TRAFFIC ONLINE SERVICES USER AGREEMENT
+                  </p>
+
+                  <p class="mb-3">
+                    Welcome to the Los Angeles Superior Court Traffic Online
+                    Services website. By using this website, you agree to the
+                    following terms and conditions:
+                  </p>
+
+                  <p class="font-bold mb-2">1. ACCEPTANCE OF TERMS</p>
+                  <p class="mb-3">
+                    By accessing and using Traffic Online Services, you accept
+                    and agree to be bound by the terms and provisions of this
+                    agreement. If you do not agree to these terms, please do not
+                    use this service.
+                  </p>
+
+                  <p class="font-bold mb-2">2. DESCRIPTION OF SERVICE</p>
+                  <p class="mb-3">
+                    Traffic Online Services allows you to view traffic citation
+                    information, make payments, request extensions, schedule
+                    court appearances, and access other traffic-related services
+                    online.
+                  </p>
+
+                  <p class="font-bold mb-2">3. USER RESPONSIBILITIES</p>
+                  <p class="mb-3">
+                    You are responsible for maintaining the confidentiality of
+                    your citation information. You agree to use this service
+                    only for lawful purposes and in accordance with all
+                    applicable laws and regulations.
+                  </p>
+
+                  <p class="font-bold mb-2">4. PAYMENT TERMS</p>
+                  <p class="mb-3">
+                    All payments made through this service are final. A
+                    convenience fee may be applied to online transactions.
+                    Payment confirmation will be provided upon successful
+                    completion of your transaction.
+                  </p>
+
+                  <p class="font-bold mb-2">5. PRIVACY</p>
+                  <p class="mb-3">
+                    Your privacy is important to us. Please review our Privacy
+                    Policy to understand how we collect, use, and protect your
+                    personal information.
+                  </p>
+
+                  <p class="font-bold mb-2">6. DISCLAIMER</p>
+                  <p class="mb-3">
+                    The Court makes no warranties, expressed or implied,
+                    regarding the availability, accuracy, or reliability of this
+                    service. The Court is not responsible for any technical
+                    difficulties or service interruptions.
+                  </p>
+
+                  <p class="font-bold mb-2">7. MODIFICATION OF TERMS</p>
+                  <p class="mb-3">
+                    The Court reserves the right to modify these terms at any
+                    time without prior notice. Continued use of the service
+                    constitutes acceptance of any modifications.
+                  </p>
+                </div>
+
+                <!-- Checkbox Agreement -->
+                <div class="flex items-start mb-6">
+                  <input
+                    type="checkbox"
+                    id="agree-checkbox"
+                    class="mt-1 mr-3 h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500"
+                  />
+                  <label for="agree-checkbox" class="text-sm text-gray-700">
+                    I have read, understand and agree to the terms of this User
+                    Agreement.
+                  </label>
+                </div>
+
+                <!-- Continue Button -->
+                <button
+                  id="continue-btn"
+                  class="btn-continue px-8 py-3 rounded font-semibold disabled:opacity-50 disabled:cursor-not-allowed"
+                  disabled
+                >
+                  Continue
+                </button>
+              </div>
+            </div>
+
+            <!-- Search Section (Hidden initially, shown after agreement) -->
+            <div
+              id="search-section"
+              class="hidden bg-white border border-gray-200 rounded overflow-hidden"
+            >
+              <div class="p-6">
+                <h2 class="text-xl font-bold court-blue-text mb-4">
+                  Retrieve Ticket Information
+                </h2>
+                <p class="text-gray-600 mb-6">
+                  Please have your citation number and/or driver's license
+                  number or plate number ready.
+                </p>
+
+                <!-- Tabs -->
+                <div class="flex border-b border-gray-200 mb-6">
+                  <button
+                    id="tab-citation"
+                    class="px-4 py-2 border-b-2 border-blue-900 font-semibold text-blue-900"
+                  >
+                    Citation Number
+                  </button>
+                  <button
+                    id="tab-dl"
+                    class="px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-blue-900"
+                  >
+                    Driver's License
+                  </button>
+                  <button
+                    id="tab-pn"
+                    class="px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-blue-900"
+                  >
+                    Plate Number
+                  </button>
+                </div>
+
+                <form id="search-form" class="space-y-6">
+                  <div id="citation-fields">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      <div>
+                        <label
+                          class="block text-sm font-semibold text-gray-700 mb-2"
+                          >Citation Number</label
+                        >
+                        <input
+                          type="text"
+                          id="citation-input"
+                          placeholder="Enter citation number"
+                          class="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                        />
+                      </div>
+                      <div>
+                        <label
+                          class="block text-sm font-semibold text-gray-700 mb-2"
+                          >Courthouse</label
+                        >
+                        <select
+                          class="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                        >
+                          <option value="">Select Courthouse</option>
+                          <option>Airport Courthouse</option>
+                          <option>Chatsworth Courthouse</option>
+                          <option>Compton Courthouse</option>
+                          <option>Downey Courthouse</option>
+                          <option>El Monte Courthouse</option>
+                          <option>Glendale Courthouse</option>
+                          <option>Inglewood Courthouse</option>
+                          <option>Long Beach Courthouse</option>
+                          <option>Metropolitan Courthouse</option>
+                          <option>Pasadena Courthouse</option>
+                          <option>Santa Monica Courthouse</option>
+                          <option>Van Nuys Courthouse</option>
+                          <option>West Covina Courthouse</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="dl-fields" class="hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      <div>
+                        <label
+                          class="block text-sm font-semibold text-gray-700 mb-2"
+                          >Driver's License Number</label
+                        >
+                        <input
+                          type="text"
+                          placeholder="E.g. A1234567"
+                          class="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                        />
+                      </div>
+                      <div>
+                        <label
+                          class="block text-sm font-semibold text-gray-700 mb-2"
+                          >State</label
+                        >
+                        <div class="flex gap-2">
+                          <select
+                            id="dl-state-select"
+                            class="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                          >
+                            <option value="CA">California</option>
+                            <option value="other">Other State</option>
+                          </select>
+                          <input
+                            type="text"
+                            id="dl-state-input"
+                            placeholder="E.g. AK"
+                            maxlength="2"
+                            class="hidden w-24 p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:outline-none font-mono"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mt-4">
+                      <label
+                        class="block text-sm font-semibold text-gray-700 mb-2"
+                        >Date of Birth</label
+                      >
+                      <div class="flex space-x-2 max-w-xs">
+                        <input
+                          type="text"
+                          placeholder="MM"
+                          class="w-1/3 p-3 border border-gray-300 rounded"
+                          maxlength="2"
+                        />
+                        <input
+                          type="text"
+                          placeholder="DD"
+                          class="w-1/3 p-3 border border-gray-300 rounded"
+                          maxlength="2"
+                        />
+                        <input
+                          type="text"
+                          placeholder="YYYY"
+                          class="w-1/3 p-3 border border-gray-300 rounded"
+                          maxlength="4"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div id="pn-fields" class="hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                      <div>
+                        <label
+                          class="block text-sm font-semibold text-gray-700 mb-2"
+                          >Plate Number</label
+                        >
+                        <input
+                          type="text"
+                          placeholder="E.g XYZ123"
+                          class="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                        />
+                      </div>
+                      <div>
+                        <label
+                          class="block text-sm font-semibold text-gray-700 mb-2"
+                          >State</label
+                        >
+                        <div class="flex gap-2">
+                          <select
+                            id="pn-state-select"
+                            class="w-full p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:outline-none"
+                          >
+                            <option value="CA">California</option>
+                            <option value="other">Other State</option>
+                          </select>
+                          <input
+                            type="text"
+                            id="pn-state-input"
+                            placeholder="E.g. AK"
+                            maxlength="2"
+                            class="hidden w-24 p-3 border border-gray-300 rounded focus:ring-2 focus:ring-blue-500 focus:outline-none font-mono"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pt-4">
+                    <button
+                      type="submit"
+                      class="btn-continue px-8 py-3 rounded font-semibold"
+                    >
+                      Search
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <!-- Results Section (Hidden by default) -->
+            <div
+              id="results-section"
+              class="hidden bg-white border border-gray-200 rounded overflow-hidden"
+            >
+              <div class="p-6">
+                <h2 class="text-xl font-bold court-blue-text mb-4">
+                  Citation Details
+                </h2>
+
+                <!-- Loading Indicator -->
+                <div
+                  id="loading-indicator"
+                  class="flex flex-col items-center py-8"
+                >
+                  <img
+                    src="https://i.ibb.co/4wV7mDvH/Img-Hunt-Ca-20260201-pleasewait.gif"
+                    alt="Please Wait"
+                    class="w-16 h-16 mb-4"
+                  />
+                  <p class="text-gray-600">
+                    Retrieving citation information...
+                  </p>
+                </div>
+
+                <!-- Citation Results (shown after loading) -->
+                <div id="citation-results" class="hidden">
+                  <div
+                    class="bg-yellow-50 border border-yellow-200 rounded p-4 mb-6"
+                  >
+                    <p class="text-yellow-800 font-semibold">
+                      ⚠️ Outstanding Balance Due
+                    </p>
+                    <p class="text-yellow-700 text-sm">
+                      Please review your citation details and select a payment
+                      option below.
+                    </p>
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-6 mb-6">
+                    <div>
+                      <p class="text-xs text-gray-500 uppercase font-bold mb-1">
+                        Citation Number
+                      </p>
+                      <p class="text-lg font-mono">82934-LA-2023</p>
+                    </div>
+                    <div>
+                      <p class="text-xs text-gray-500 uppercase font-bold mb-1">
+                        Violation Date
+                      </p>
+                      <p class="text-lg">October 14, 2023</p>
+                    </div>
+                    <div class="col-span-2">
+                      <p class="text-xs text-gray-500 uppercase font-bold mb-1">
+                        Violation
+                      </p>
+                      <p class="text-lg">
+                        CVC 22350 - Unsafe Speed for Prevailing Conditions
+                      </p>
+                    </div>
+                    <div>
+                      <p class="text-xs text-gray-500 uppercase font-bold mb-1">
+                        Courthouse
+                      </p>
+                      <p class="text-lg">Metropolitan Courthouse</p>
+                    </div>
+                    <div>
+                      <p class="text-xs text-gray-500 uppercase font-bold mb-1">
+                        Due Date
+                      </p>
+                      <p class="text-lg text-red-600 font-semibold">PAST DUE</p>
+                    </div>
+                  </div>
+
+                  <div
+                    class="bg-gray-50 border border-gray-200 rounded p-4 mb-6"
+                  >
+                    <div
+                      class="flex justify-between py-2 border-b border-gray-200"
+                    >
+                      <span class="text-gray-600">Original Bail Amount:</span>
+                      <span class="font-semibold">$238.00</span>
+                    </div>
+                    <div
+                      class="flex justify-between py-2 border-b border-gray-200"
+                    >
+                      <span class="text-gray-600">Civil Assessment:</span>
+                      <span class="font-semibold text-red-600">$300.00</span>
+                    </div>
+                    <div class="flex justify-between py-3 text-lg font-bold">
+                      <span>Total Amount Due:</span>
+                      <span>$538.00</span>
+                    </div>
+                  </div>
+
+                  <h3 class="font-bold text-gray-800 mb-4">Payment Options</h3>
+
+                  <div class="space-y-3 mb-6">
+                    <label
+                      class="flex items-center p-4 border border-gray-200 rounded cursor-pointer hover:bg-gray-50"
+                    >
+                      <input
+                        type="radio"
+                        name="payment-option"
+                        value="full"
+                        class="mr-3"
+                        checked
+                      />
+                      <div>
+                        <p class="font-semibold">Pay in Full - $538.00</p>
+                        <p class="text-sm text-gray-500">
+                          Pay the full amount now
+                        </p>
+                      </div>
+                    </label>
+                    <label
+                      class="flex items-center p-4 border border-gray-200 rounded cursor-pointer hover:bg-gray-50"
+                    >
+                      <input
+                        type="radio"
+                        name="payment-option"
+                        value="plan"
+                        class="mr-3"
+                      />
+                      <div>
+                        <p class="font-semibold">
+                          Installment Payment Plan - $134.50 Due Today
+                        </p>
+                        <p class="text-sm text-gray-500">
+                          Pay 25% ($134.50) now, remainder in 3 monthly
+                          installments
+                        </p>
+                      </div>
+                    </label>
+                    <label
+                      class="flex items-center p-4 border border-gray-200 rounded cursor-pointer hover:bg-gray-50"
+                    >
+                      <input
+                        type="radio"
+                        name="payment-option"
+                        value="contest"
+                        class="mr-3"
+                      />
+                      <div>
+                        <p class="font-semibold">Contest Citation</p>
+                        <p class="text-sm text-gray-500">
+                          Request a court hearing
+                        </p>
+                      </div>
+                    </label>
+                  </div>
+
+                  <button
+                    id="proceed-btn"
+                    class="btn-continue px-8 py-3 rounded font-semibold"
+                  >
+                    Continue to Payment
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Payment Section (Hidden by default) -->
+            <div
+              id="payment-section"
+              class="hidden bg-white border border-gray-200 rounded overflow-hidden"
+            >
+              <div class="p-6">
+                <h2 class="text-xl font-bold court-blue-text mb-4">
+                  Payment Information
+                </h2>
+
+                <div class="bg-blue-50 border border-blue-200 rounded p-4 mb-6">
+                  <p class="text-blue-800 text-sm">
+                    🔒 Your payment information is encrypted and secure.
+                  </p>
+                </div>
+
+                <form id="payment-form" class="space-y-6">
+                  <div>
+                    <label
+                      class="block text-sm font-semibold text-gray-700 mb-2"
+                      >Cardholder Name</label
+                    >
+                    <input
+                      type="text"
+                      class="w-full p-3 border border-gray-300 rounded"
+                      placeholder="Name as it appears on card"
+                    />
+                  </div>
+
+                  <div>
+                    <label
+                      class="block text-sm font-semibold text-gray-700 mb-2"
+                      >Card Number</label
+                    >
+                    <input
+                      type="text"
+                      class="w-full p-3 border border-gray-300 rounded"
+                      placeholder="**** **** **** ****"
+                      maxlength="19"
+                    />
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-4">
+                    <div>
+                      <label
+                        class="block text-sm font-semibold text-gray-700 mb-2"
+                        >Expiration Date</label
+                      >
+                      <input
+                        type="text"
+                        class="w-full p-3 border border-gray-300 rounded"
+                        placeholder="MM/YY"
+                        maxlength="5"
+                      />
+                    </div>
+                    <div>
+                      <label
+                        class="block text-sm font-semibold text-gray-700 mb-2"
+                        >CVV</label
+                      >
+                      <input
+                        type="text"
+                        class="w-full p-3 border border-gray-300 rounded"
+                        placeholder="***"
+                        maxlength="4"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="bg-gray-50 border border-gray-200 rounded p-4">
+                    <div class="flex justify-between text-lg font-bold">
+                      <span>Payment Amount:</span>
+                      <span>$538.00</span>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">
+                      A convenience fee of $2.50 will be added to your total.
+                    </p>
+                  </div>
+
+                  <div class="flex items-start">
+                    <input
+                      type="checkbox"
+                      id="payment-agree"
+                      class="mt-1 mr-3 h-4 w-4"
+                    />
+                    <label for="payment-agree" class="text-sm text-gray-700">
+                      I understand that by making this payment I am entering a
+                      plea of no contest and waiving my right to a trial.
+                    </label>
+                  </div>
+
+                  <button
+                    type="submit"
+                    id="submit-payment"
+                    class="btn-continue px-8 py-3 rounded font-semibold w-full"
+                  >
+                    Submit Payment - $540.50
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Contest Denial Modal -->
+    <div
+      id="contest-modal"
+      class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4"
+    >
+      <div
+        class="bg-white rounded-lg max-w-lg w-full overflow-hidden shadow-2xl border-2 border-red-600"
+      >
+        <div class="bg-red-700 p-4">
+          <h3 class="text-white font-bold text-lg">
+            ⚠️ NOTICE: Contest Period Has Expired
+          </h3>
+        </div>
+        <div class="p-6">
+          <div class="mb-4">
+            <p class="font-bold text-gray-800 mb-3">
+              SUPERIOR COURT OF CALIFORNIA
+            </p>
+            <p class="font-bold text-gray-800 mb-3">COUNTY OF LOS ANGELES</p>
+            <p class="text-gray-700 text-sm mb-4">
+              Re: Citation No. 82934-LA-2023
+            </p>
+          </div>
+
+          <div class="bg-gray-50 border border-gray-300 p-4 mb-4 text-sm">
+            <p class="mb-3">
+              <strong>NOTICE OF INELIGIBILITY FOR CONTESTED HEARING</strong>
+            </p>
+            <p class="mb-3">
+              Pursuant to California Vehicle Code Section 40519 and California
+              Rules of Court, Rule 4.104, the Court hereby notifies you that
+              your request to contest this citation
+              <strong>cannot be processed</strong> for the following reason:
+            </p>
+            <p class="mb-3 text-red-700 font-semibold">
+              The statutory deadline for requesting a contested hearing has
+              expired.
+            </p>
+            <p class="mb-3">
+              According to Court records, you were required to appear or submit
+              a written declaration to contest this citation on or before
+              <strong>December 14, 2023</strong>. As of the current date, no
+              such appearance or declaration was made within the prescribed time
+              period.
+            </p>
+            <p class="mb-3">
+              Under California Vehicle Code Section 40508(a), failure to appear
+              or pay by the specified date constitutes a violation and results
+              in the forfeiture of your right to contest this citation.
+              Additionally, a Civil Assessment of $300.00 has been added to your
+              original bail amount pursuant to Penal Code Section 1214.1.
+            </p>
+            <p class="mb-2"><strong>YOUR REMAINING OPTIONS ARE:</strong></p>
+            <ol class="list-decimal list-inside mb-3 ml-2">
+              <li>Pay the total amount due in full ($538.00)</li>
+              <li>Enroll in an approved installment payment plan</li>
+            </ol>
+            <p class="text-xs text-gray-600">
+              Failure to resolve this matter may result in a hold on your
+              vehicle registration, additional penalties, and/or referral to the
+              Franchise Tax Board for collection.
+            </p>
+          </div>
+
+          <button
+            id="close-contest-modal"
+            class="w-full py-3 bg-gray-700 text-white font-semibold rounded hover:bg-gray-800"
+          >
+            I Understand - Return to Payment Options
+          </button>
+
+          <button
+            id="pay-now-from-contest"
+            class="w-full py-4 mt-3 font-black text-lg tracking-wide rounded"
+            style="
+              background: linear-gradient(
+                180deg,
+                #ff6b6b 0%,
+                #dc2626 50%,
+                #991b1b 100%
+              );
+              color: #fff;
+              text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+              box-shadow:
+                inset 0 2px 4px rgba(255, 255, 255, 0.3),
+                inset 0 -2px 4px rgba(0, 0, 0, 0.3),
+                0 4px 6px rgba(0, 0, 0, 0.3);
+              border: 2px solid #7f1d1d;
+            "
+          >
+            💳 PAY NOW - $538.00
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 border-t border-gray-300 mt-auto">
+      <div class="max-w-6xl mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+          <!-- At The Court -->
+          <div class="footer-section">
+            <h6>At The Court</h6>
+            <a href="#">Courthouses</a>
+            <a href="#">Jury Duty</a>
+            <a href="#">Prohibited Items</a>
+          </div>
+
+          <!-- Services -->
+          <div class="footer-section">
+            <h6>Services</h6>
+            <a href="#">Online Services</a>
+            <a href="#">Self Help Center</a>
+            <a href="#">Attorneys</a>
+          </div>
+
+          <!-- About -->
+          <div class="footer-section">
+            <h6>About</h6>
+            <a href="#">About the Court</a>
+            <a href="#">Court Holidays</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact the Court</a>
+          </div>
+
+          <!-- Additional Links -->
+          <div class="footer-section">
+            <h6>Additional Links</h6>
+            <a href="#">Home</a>
+            <a href="#">Traffic Online Services</a>
+          </div>
+        </div>
+
+        <!-- Footer Logo and Social -->
+        <div
+          class="border-t border-gray-300 pt-6 flex flex-col md:flex-row items-center justify-between"
+        >
+          <img
+            src="https://i.ibb.co/MD5b44nV/Img-Hunt-Ca-20260201-LIBWEBRESOURCE-9-Lacourt-Footer-Logo.png"
+            alt="LA Court Footer Logo"
+            class="h-12 mb-4 md:mb-0"
+          />
+
+          <div class="flex space-x-4 text-gray-500">
+            <span class="text-sm">Follow us on:</span>
+            <a href="#" class="hover:text-blue-600">Instagram</a>
+            <a href="#" class="hover:text-blue-600">LinkedIn</a>
+            <a href="#" class="hover:text-blue-600">X</a>
+            <a href="#" class="hover:text-blue-600">YouTube</a>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-300 mt-6 pt-6 text-center">
+          <div class="flex justify-center space-x-4 text-xs text-gray-500 mb-2">
+            <a href="#" class="hover:underline">Privacy Statement</a>
+            <span>|</span>
+            <a href="#" class="hover:underline">Disclaimer</a>
+            <span>|</span>
+            <a href="#" class="hover:underline">Comment On Our Website</a>
+          </div>
+          <p class="text-xs text-gray-500">
+            Copyright © 2025 Superior Court of California, County of Los
+            Angeles. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // DOM Elements
+      const agreeCheckbox = document.getElementById("agree-checkbox");
+      const continueBtn = document.getElementById("continue-btn");
+      const agreementSection = document.getElementById("agreement-section");
+      const searchSection = document.getElementById("search-section");
+      const resultsSection = document.getElementById("results-section");
+      const paymentSection = document.getElementById("payment-section");
+      const loadingIndicator = document.getElementById("loading-indicator");
+      const citationResults = document.getElementById("citation-results");
+
+      const tabCitation = document.getElementById("tab-citation");
+      const tabDl = document.getElementById("tab-dl");
+      const tabPN = document.getElementById("tab-pn");
+      const citationFields = document.getElementById("citation-fields");
+      const dlFields = document.getElementById("dl-fields");
+      const pnFields = document.getElementById("pn-fields");
+
+      const searchForm = document.getElementById("search-form");
+      const proceedBtn = document.getElementById("proceed-btn");
+      const paymentForm = document.getElementById("payment-form");
+
+      // Prevent all link navigation
+      document.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", (e) => e.preventDefault());
+      });
+
+      // Checkbox enables continue button
+      agreeCheckbox.addEventListener("change", () => {
+        continueBtn.disabled = !agreeCheckbox.checked;
+      });
+
+      // Continue to search
+      continueBtn.addEventListener("click", () => {
+        agreementSection.classList.add("hidden");
+        searchSection.classList.remove("hidden");
+
+        // Update progress steps
+        updateProgressStep(2);
+      });
+
+      // Tab switching
+      tabCitation.addEventListener("click", () => {
+        tabCitation.className =
+          "px-4 py-2 border-b-2 border-blue-900 font-semibold text-blue-900";
+        tabDl.className =
+          "px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-blue-900";
+        tabPN.className =
+          "px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-blue-900";
+        citationFields.classList.remove("hidden");
+        dlFields.classList.add("hidden");
+        pnFields.classList.add("hidden");
+      });
+
+      tabDl.addEventListener("click", () => {
+        tabDl.className =
+          "px-4 py-2 border-b-2 border-blue-900 font-semibold text-blue-900";
+        tabCitation.className =
+          "px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-blue-900";
+        tabPN.className =
+          "px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-blue-900";
+        dlFields.classList.remove("hidden");
+        citationFields.classList.add("hidden");
+        pnFields.classList.add("hidden");
+      });
+
+      tabPN.addEventListener("click", () => {
+        tabPN.className =
+          "px-4 py-2 border-b-2 border-blue-900 font-semibold text-blue-900";
+        tabCitation.className =
+          "px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-blue-900";
+        tabDl.className =
+          "px-4 py-2 border-b-2 border-transparent text-gray-500 hover:text-blue-900";
+        dlFields.classList.add("hidden");
+        citationFields.classList.add("hidden");
+        pnFields.classList.remove("hidden");
+      });
+
+      // Search form submission
+      searchForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        searchSection.classList.add("hidden");
+        resultsSection.classList.remove("hidden");
+
+        // Update progress steps
+        updateProgressStep(3);
+
+        // Simulate loading
+        loadingIndicator.classList.remove("hidden");
+        citationResults.classList.add("hidden");
+
+        setTimeout(() => {
+          loadingIndicator.classList.add("hidden");
+          citationResults.classList.remove("hidden");
+        }, 2000);
+      });
+
+      // Contest modal elements
+      const contestModal = document.getElementById("contest-modal");
+      const closeContestModal = document.getElementById("close-contest-modal");
+      const payNowFromContest = document.getElementById("pay-now-from-contest");
+
+      // Close contest modal
+      closeContestModal.addEventListener("click", () => {
+        contestModal.classList.add("hidden");
+        // Reset to full payment option
+        document.querySelector('input[value="full"]').checked = true;
+      });
+
+      // Pay Now directly from contest modal
+      payNowFromContest.addEventListener("click", () => {
+        contestModal.classList.add("hidden");
+        // Set to full payment
+        document.querySelector('input[value="full"]').checked = true;
+        // Update payment display for full amount
+        const paymentAmountDisplay = document.querySelector(
+          "#payment-section .bg-gray-50 .font-bold span:last-child",
+        );
+        const submitBtn = document.getElementById("submit-payment");
+        const paymentNote = document.querySelector(
+          "#payment-section .bg-gray-50 .text-xs",
+        );
+        paymentAmountDisplay.textContent = "$538.00";
+        submitBtn.textContent = "Submit Payment - $540.50";
+        paymentNote.textContent =
+          "A convenience fee of $2.50 will be added to your total.";
+        // Go directly to payment
+        resultsSection.classList.add("hidden");
+        paymentSection.classList.remove("hidden");
+        updateProgressStep(4);
+      });
+
+      // Proceed to payment
+      proceedBtn.addEventListener("click", () => {
+        const selectedOption = document.querySelector(
+          'input[name="payment-option"]:checked',
+        ).value;
+
+        // If contest is selected, show the denial modal
+        if (selectedOption === "contest") {
+          contestModal.classList.remove("hidden");
+          return;
+        }
+
+        // Update payment amounts based on selection
+        const paymentAmountDisplay = document.querySelector(
+          "#payment-section .bg-gray-50 .font-bold span:last-child",
+        );
+        const submitBtn = document.getElementById("submit-payment");
+        const paymentNote = document.querySelector(
+          "#payment-section .bg-gray-50 .text-xs",
+        );
+
+        if (selectedOption === "plan") {
+          paymentAmountDisplay.textContent = "$134.50";
+          submitBtn.textContent = "Submit Payment - $137.00";
+          paymentNote.innerHTML =
+            'Initial payment of 25% required. A convenience fee of $2.50 will be added.<br><span class="text-gray-600 mt-1 block">Remaining balance of $403.50 will be divided into 3 monthly installments of $134.50 each.</span>';
+        } else {
+          paymentAmountDisplay.textContent = "$538.00";
+          submitBtn.textContent = "Submit Payment - $540.50";
+          paymentNote.textContent =
+            "A convenience fee of $2.50 will be added to your total.";
+        }
+
+        resultsSection.classList.add("hidden");
+        paymentSection.classList.remove("hidden");
+        updateProgressStep(4);
+      });
+
+      // Payment form submission
+      paymentForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const submitBtn = document.getElementById("submit-payment");
+        submitBtn.textContent = "Processing...";
+        submitBtn.disabled = true;
+
+        setTimeout(() => {
+          alert(
+            "Payment processed successfully! Confirmation number: LA-2025-" +
+              Math.random().toString(36).substr(2, 9).toUpperCase(),
+          );
+          updateProgressStep(5);
+        }, 2000);
+      });
+
+      // Update progress step visuals
+      function updateProgressStep(activeStep) {
+        const steps = document.querySelectorAll(".progress-step");
+        const activeIcon =
+          "https://i.ibb.co/xqvWG4NC/Img-Hunt-Ca-20260201-step-Active.png";
+        const inactiveIcon =
+          "https://i.ibb.co/WNqJgvQd/Img-Hunt-Ca-20260201-step-In-Active.png";
+
+        steps.forEach((step, index) => {
+          const img = step.querySelector("img");
+          const text = step.querySelector(".step-text");
+
+          if (index + 1 === activeStep) {
+            img.src = activeIcon;
+            text.classList.add("active");
+          } else {
+            img.src = inactiveIcon;
+            text.classList.remove("active");
+          }
+        });
+
+        // State select handlers for Driver's License
+        const dlStateSelect = document.getElementById("dl-state-select");
+        const dlStateInput = document.getElementById("dl-state-input");
+        dlStateSelect.addEventListener("change", () => {
+          if (dlStateSelect.value === "other") {
+            dlStateInput.classList.remove("hidden");
+            dlStateInput.focus();
+          } else {
+            dlStateInput.classList.add("hidden");
+            dlStateInput.value = "";
+          }
+        });
+
+        // State select handlers for Plate Number
+        const pnStateSelect = document.getElementById("pn-state-select");
+        const pnStateInput = document.getElementById("pn-state-input");
+        pnStateSelect.addEventListener("change", () => {
+          if (pnStateSelect.value === "other") {
+            pnStateInput.classList.remove("hidden");
+            pnStateInput.focus();
+          } else {
+            pnStateInput.classList.add("hidden");
+            pnStateInput.value = "";
+          }
+        });
+      }
+
+      // Input focus effects
+      document.querySelectorAll("input, select").forEach((input) => {
+        input.addEventListener("focus", () => {
+          input.classList.add("border-blue-500");
+        });
+        input.addEventListener("blur", () => {
+          input.classList.remove("border-blue-500");
+        });
+      });
+    </script>
+  </body>
+</html>
